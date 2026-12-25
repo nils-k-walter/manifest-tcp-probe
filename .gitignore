@@ -1,0 +1,9 @@
+# nils-k-walter/manifest-tcp-probe
+bin/
+*.test
+.pytest_cache/
+*.swp
+tmp/
+dist/
+*.swo
+*.log

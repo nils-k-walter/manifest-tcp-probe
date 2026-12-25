@@ -1,0 +1,1 @@
+Reads host-port pairs from a checksum manifest CSV stream, probes TCP latency, prints summary counts, and exits cleanly on SIGPIPE.
